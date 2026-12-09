@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.user.mac-gemini-mcp</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/YOUR_USER/.gemini/antigravity/scratch/mac-gemini-mcp/.venv/bin/mac-gemini-mcp</string>
+    <string>-c</string>
+    <string>/Users/YOUR_USER/.gemini/antigravity/scratch/mac-gemini-mcp/config.toml</string>
+    <string>serve</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>/Users/YOUR_USER/.gemini/antigravity/scratch/mac-gemini-mcp</string>
+
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+
+  <key>StandardOutPath</key>
+  <string>/Users/YOUR_USER/.gemini/antigravity/scratch/mac-gemini-mcp/logs/launchd.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/YOUR_USER/.gemini/antigravity/scratch/mac-gemini-mcp/logs/launchd.err.log</string>
+</dict>
+</plist>
